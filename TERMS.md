@@ -24,11 +24,15 @@ You agree not to:
 
 4. Music and Third-Party Content
 
-Moon does not claim ownership of music, recordings, artwork, or other content retrieved through external services.
+Moon may retrieve music search results, track information, and playback content through third-party providers. Depending on the enabled features and availability, these providers may include YouTube, SoundCloud, Bandcamp, NicoNico, Twitch, Vimeo, and direct HTTP sources.
 
-Music availability depends on third-party providers. Moon does not guarantee that any particular track, source, or search result will remain available.
+Moon does not own the music, recordings, artwork, or other third-party content made available through these providers, and does not grant users any license or ownership rights to such content.
 
-Users are responsible for ensuring that their use of third-party content complies with applicable laws and the relevant providers’ terms and policies.
+Each provider operates under its own terms, policies, and technical restrictions. Users must comply with applicable laws and the terms governing the content and services they access.
+
+The availability of a music source does not constitute a representation that Moon has been endorsed, authorized, or licensed by that provider or by the relevant rights holders.
+
+Moon may restrict or disable a source or feature when necessary.
 
 5. Availability and Modifications
 
