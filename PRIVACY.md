@@ -34,16 +34,24 @@ Hosting and infrastructure providers may independently retain server or operatio
 
 4. Third-Party Services
 
-Moon relies on third-party services to operate, including:
+Moon relies on external services and infrastructure to provide its functionality.
 
-* Discord: For bot interactions, server access, and voice functionality.
-* Lavalink Hosting: For music search and audio playback processing.
-* External Music Providers: For music search results and related track information.
-* Wispbyte: For hosting the Bot’s application.
+These services may include:
 
-Information required to provide music functionality may be transmitted to these services.
+* Discord: Handles bot interactions, server access, and voice functionality.
+* Lavalink Hosting: Processes music search requests and audio playback.
+* YouTube: When enabled, Moon uses the YouTube source plugin through its Lavalink infrastructure to retrieve search results, track information, and playback data.
+* Other Music Providers: Depending on enabled sources, these may include SoundCloud, Bandcamp, NicoNico, Twitch, Vimeo, and direct HTTP sources.
+* Remote Cipher Service: The YouTube integration may use a remote service to process technical data required for resolving playback URLs.
+* Wispbyte: Hosts the Moon bot application.
 
-These providers operate under their own privacy policies and terms. Moon does not control their independent data collection or retention practices.
+Music search terms, URLs, video identifiers, track metadata, and technical playback requests may be transmitted to Lavalink and the relevant external providers when necessary to fulfill a music request.
+
+External services may independently process connection information, technical request data, and operational logs under their own privacy policies and terms.
+
+Moon does not control the independent data collection, processing, or retention practices of these providers.
+
+Moon does not intentionally maintain a permanent listening-history database or sell users’ personal information.
 
 5. Data Sharing
 
